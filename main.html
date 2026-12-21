@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#0a0a2a">
+<title>🎄 С Новым годом! 🎄</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Снег -->
+<canvas id="snow"></canvas>
+
+<!-- Основной контент -->
+<div class="container">
+
+  <!-- Гирлянда -->
+  <div class="garland">
+    <div class="bulb"></div><div class="bulb"></div><div class="bulb"></div>
+    <div class="bulb"></div><div class="bulb"></div><div class="bulb"></div>
+    <div class="bulb"></div><div class="bulb"></div><div class="bulb"></div>
+  </div>
+
+  <h1>🎄 С Новым годом! 🎄</h1>
+  <p class="subtitle">Наша семья — наша главная ёлка 💚</p>
+
+  <!-- Ёлка-кнопка -->
+  <div class="tree-wrap">
+    <button class="tree-btn" id="treeBtn" aria-label="Загадать желание">
+      <div class="tree">
+
+        <!-- Три яруса ёлки -->
+        <div class="tree-layer layer-1"></div>
+        <div class="tree-layer layer-2"></div>
+        <div class="tree-layer layer-3"></div>
+
+        <!-- Ствол -->
+        <div class="tree-trunk"></div>
+
+        <!-- Звезда -->
+        <div class="star-top">⭐</div>
+
+        <!-- Игрушки -->
+        <div class="ornament" style="top:18%; left:26%;">🔴</div>
+        <div class="ornament" style="top:30%; left:40%; animation-delay:.4s;">🎁</div>
+        <div class="ornament" style="top:40%; left:18%; animation-delay:.8s;">🟡</div>
+        <div class="ornament" style="top:52%; left:28%; animation-delay:.2s;">🔵</div>
+        <div class="ornament" style="top:66%; left:22%; animation-delay:.6s;">🟢</div>
+        <div class="ornament" style="top:26%; left:62%; animation-delay:.3s;">🟣</div>
+        <div class="ornament" style="top:46%; left:70%; animation-delay:.7s;">🟠</div>
+        <div class="ornament" style="top:64%; left:72%; animation-delay:.5s;">🔴</div>
+
+        <!-- Свечение -->
+        <div class="tree-glow"></div>
+
+      </div>
+    </button>
+    <div class="tree-hint" id="treeHint">👆 Нажми на ёлку — загадай желание</div>
+  </div>
+
+  <!-- Кнопки -->
+  <div class="buttons">
+    <button class="btn" id="btnFirework">🎆 Салют!</button>
+    <button class="btn green" id="btnJoke">⛄ Шутка</button>
+  </div>
+
+  <!-- Форма желания -->
+  <div class="wish-modal" id="wishModal">
+    <div class="wish-card">
+      <button class="wish-close" id="wishClose" aria-label="Закрыть">✕</button>
+      <h3>✨ Загадай желание ✨</h3>
+      <p class="wish-sub">Напиши, что ты хочешь в новом году — и оно сохранится!</p>
+
+      <form id="wishForm" autocomplete="off">
+        <input type="text" id="wishInput" placeholder="Например: поехать на море…" maxlength="120" required>
+        <button type="submit" class="btn blue">🌟 Загадать</button>
+      </form>
+
+      <div class="wish-list-wrap">
+        <h4>🎁 Уже загадано:</h4>
+        <ul id="wishList" class="wish-list"></ul>
+        <button type="button" class="btn-clear" id="wishClear">Очистить всё</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Снеговик -->
+  <div class="snowman" id="snowmanBtn" title="Нажми на меня!">⛄</div>
+  <p id="joke" class="joke-text"></p>
+
+</div>
+
+<footer>Сделано с любовью для семьи ❤️❄️</footer>
+
+<!-- Индикатор музыки -->
+<div class="music-badge" id="musicBadge">
+  <span class="note">🎵</span> <span id="musicStatus">Кликни — включится 🎵</span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
